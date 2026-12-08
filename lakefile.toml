@@ -1,0 +1,10 @@
+name = "TriBodyVol2"
+defaultTargets = ["TriBodyVol2", "tribody_vol2_audit"]
+
+[[lean_lib]]
+name = "TriBodyVol2"
+
+[[lean_exe]]
+name = "tribody_vol2_audit"
+root = "TriBodyVol2Audit"
+supportInterpreter = true
